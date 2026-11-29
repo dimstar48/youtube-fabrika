@@ -1,0 +1,14 @@
+{
+  "baslik": "Bir Kenti Savaş Değil, Çamur Bitirdi: Kaunos",
+  "ses": "tr-TR-AhmetNeural",
+  "sahneler": [
+    {"dosya": "g00.jpg", "metin": "Bu mezarlar yaklaşık iki bin dört yüz yıl önce, dağın yüzüne elle oyuldu."},
+    {"dosya": "g01.jpg", "metin": "Burası Kaunos. Muğla'nın Dalyan kıyısında, bir zamanlar denizin tam kenarında duran bir liman kenti."},
+    {"dosya": "g02.jpg", "metin": "Gemiler buradan tuz ve tuzlanmış balık taşırdı."},
+    {"dosya": "g03.jpg", "metin": "Ama nehir her yıl biraz daha alüvyon getirdi. Liman yavaş yavaş doldu ve deniz kentten uzaklaştı."},
+    {"dosya": "g04.jpg", "metin": "Bugün Kaunos, kıyıdan kilometrelerce içeride."},
+    {"dosya": "g05.jpg", "metin": "Bataklıklar sıtmayı getirdi. Antik yazarlar, Kaunosluların yüzünün yeşilimsi olduğunu anlatır."},
+    {"dosya": "g00.jpg", "metin": "En büyük mezara dikkatle bakın: yarım kalmış. Ustalar bir gün işi bıraktı ve bir daha dönmedi."},
+    {"dosya": "g07.jpg", "metin": "Bir kenti savaş değil, çamur bitirdi. Sizce bugünün hangi kenti aynı sonu yaşayabilir?"}
+  ]
+}

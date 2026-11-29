@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.env
+f5env/
+modeller/
+sesler/*/
+!sesler/_sablon/
+sesler/_sablon/*
+!sesler/_sablon/ses.json
+*.wav
+*.mp3
+*.mp4
+*.m4a
+*.jpg
+*.png
+*.ass
